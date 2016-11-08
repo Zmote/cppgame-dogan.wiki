@@ -1,3 +1,8 @@
+###[Project Documents](https://drive.google.com/drive/folders/0B5m8deNWbJhDdVphb0dpSDZCMWc)
+* [Project Idea](https://docs.google.com/document/d/1wePNu5YdJPyBLsuwF6J0BoM7QJrxopyXg_uiNsI2rtk/edit?usp=drive_web)
+* [Project Tools & Info](https://docs.google.com/document/d/1LgWM8gLUt47OMbQy0T9x-U8vIy0vP-_i759pVS_vKaE/edit?usp=drive_web)
+* [Game Features](https://docs.google.com/document/d/1Vq0Ihrmb8b5_WDtth75AcEUBGYrFezspyjTQZVqn93o/edit)
+
 ###[Story Documents](https://drive.google.com/drive/folders/0B5m8deNWbJhDdVlzdnRKTEJ2eDA)  
 * [Story Overview](https://docs.google.com/document/d/185b5hqm3dktCV-T7-FROAooV1L5dU9ESlD6dxByvkIw/edit)  
 * [Story Progression](https://drive.google.com/drive/folders/0B5m8deNWbJhDZmJ5QVdDcERCOWM)  
