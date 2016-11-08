@@ -6,3 +6,9 @@
 
 #Git - Management Tool
 * SourceTree: https://www.sourcetreeapp.com/
+
+#IDE's
+* Visual Studio 2015: https://www.visualstudio.com/de/vs/
+* Cevelop: https://www.cevelop.com/
+* Marmalade IDE: https://www.madewithmarmalade.com/platform
+* Jetbrains CLion: https://www.jetbrains.com/clion/
