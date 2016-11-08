@@ -1,3 +1,1 @@
-Story Overview
-Characters
-Levels
+[Story Overview](https://docs.google.com/document/d/185b5hqm3dktCV-T7-FROAooV1L5dU9ESlD6dxByvkIw/edit)
