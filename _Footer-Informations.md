@@ -1,1 +1,1 @@
-[Zafer Dogan](https://ch.linkedin.com/in/zafer-dogan-20133186) | [Cemil Dogan](https://ch.linkedin.com/in/cemil-dogan-0205a932) | www.cppgame-dogan.ch (n/a for now)
+[Zafer Dogan](https://ch.linkedin.com/in/zafer-dogan-20133186) | [Cemil Dogan](https://ch.linkedin.com/in/cemil-dogan-0205a932) | www.cppgame-dogan.ch
