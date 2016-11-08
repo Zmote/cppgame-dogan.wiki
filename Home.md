@@ -3,4 +3,4 @@
 
 Hi and welcome to the cppgame-dogan Wiki. Me and my cousin are attempting to program a simple 2D game in C++. We'll try to record our development progress here. Open the tab **"Pages"** for openly accessible WIKI pages.
 
-http://i126.photobucket.com/albums/p111/Zaferium/cpp_dogan_logo_zpsnmhwvjn6.jpg
+![cppdogan_logo](http://i126.photobucket.com/albums/p111/Zaferium/cpp_dogan_logo_zpsnmhwvjn6.jpg)
