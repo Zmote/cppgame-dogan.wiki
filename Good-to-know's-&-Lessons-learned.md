@@ -1,5 +1,5 @@
 #Git
-* How to "remove" files defined in gitignore afterwars?  
+How to "remove" files defined in gitignore afterwars?  
 1. Remove all files from cache/track index: **git rm --cached -r .**  
 2. update gitignore file with the new patterns  
 3. **git add .** (will only add those that don't match pattern + remove files from remote as well that match pattern)  
