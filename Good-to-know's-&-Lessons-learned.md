@@ -24,17 +24,13 @@ Build and Run the Hello World Program:
 10.  Replace the content of "SFMLHelloWorld.cpp" with the example program from the Code::Blocks tutorial.  Before we can build it, we need to tell the project where to find the SFML header files (include), and what libraries to link to when building (lib).
 11.  By default, the Debug configuration will be selected as the Active configuration; we will edit the settings for this configuration first.  In the Project Explorer, Right-click on "SFMLHelloWorld" and select Properties.  In the properties dialog, select C/C++ Build > Settings > Tool Settings.  This is where you configure your project for search paths, library linking, and other options.  Starting top to bottom, the first thing you probably want to do is to define the SFML_DYNAMIC macro (this is for dynamic library linking, e.g. DLLs, don't do this if you are going to perform static linking).  Under GCC C++ Compiler > Preprocessor, click the "plus/add" icon under Defined symbols (-D) and add "SFML_DYNAMIC" (see image).
 
-![eclipse_define](https://drive.google.com/open?id=0B5m8deNWbJhDc2lRM0w5RmpFWm8)
-
 12.  Include the SFML header files on the search path.  Under GCC C++ Compiler > Includes, click the "plus/add" icon under Include paths (-I) and add "C:\proj\lib\SFML-1.6\include" where "C:\proj\lib\SFML-1.6" is the path of your SFML installation (see image).
 
-
-
 13.  Tell the Linker where to find the SFML libraries.  Under MinGW C++ Linker > Libraries, click the "plus/add" icon under Libraries (-l) and add "sfml-system-d".  NOTE: this is the debug SFML system library; add this library if you are editing your debug configuration (as shown in the image).  You can toggle between debug/release configurations at the top of this dialog under Configuration:.  If this configuration is the release configuration, use the release library ("sfml-system").  You can optionally add the other libraries as shown.  Note that the linking order matters (as explained in the Code::Blocks tutorial).
-
-
 
 14.  Add the lib dir to the library search path.  Under MinGW C++ Linker > Libraries, click the "plus/add" icon under Library search path (-L) and add "C:\proj\lib\SFML-1.6\lib", again, where "C:\proj\lib\SFML-1.6" is the path of your SFML installation (see image).
 15.  Hit Apply to save changes.  Perform steps 11 to 14 once more for the Release configuration by first selecting "Release" under Configuration:.
 16.  In the code editor, press ctrl+B to build the program.  Run it by going to Project Explorer > SFMLHelloWorld > Binaries, right-click on "SFMLHelloWorld.exe" and select Run As > Local C/C++ Application.
 That should be it!  Hopefully this is helpful.  I think this is enough to post under the tutorials; if Laurent would feel so inclined, please feel free to add-to/repost as another installation tutorial.
+
+See [Tutorial Pictures](https://drive.google.com/drive/folders/0B5m8deNWbJhDZ2M0YWVzZW44YVE) for further guidance.
