@@ -5,7 +5,8 @@
 
 ## Marmalade  
 * [Youtube: Marmalade: Vid Tut 1](https://www.youtube.com/watch?v=vZ6qnWaOjfM&list=PLvNUhtfPMOS0WD7DbVjeQHKUHz7RpvkTq)
-* [Youtube: Marmalade: Vid Tut 2](https://www.youtube.com/user/madewithmarmaladecom/playlists)  
+* [Youtube: Marmalade: Vid Tut 2](https://www.youtube.com/user/madewithmarmaladecom/playlists)
+
 #Text Tutorials  
 ##Torque2d  
 * [Torque2d Github Tut](https://github.com/GarageGames/Torque2D/wiki)
