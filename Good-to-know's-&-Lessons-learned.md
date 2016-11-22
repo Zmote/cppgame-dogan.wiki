@@ -37,14 +37,14 @@ That should be it!  Hopefully this is helpful.  I think this is enough to post u
 
 See [Tutorial Pictures](https://drive.google.com/drive/folders/0B5m8deNWbJhDZ2M0YWVzZW44YVE) for further guidance.
 * Linking order for static linking:
-sfml-graphics-s-d
-sfml-window-s-d
-sfml-main-d
-opengl32
-sfml-system-s-d
-winmm
-gdi32
-freetype
-jpeg
+** sfml-graphics-s-d
+** sfml-window-s-d
+** sfml-main-d
+** opengl32
+** sfml-system-s-d
+** winmm
+** gdi32
+** freetype
+** jpeg
 
 -s(static), -d(debug), for release, use only -s flagged libs. Notice, audio is not yet included here.
