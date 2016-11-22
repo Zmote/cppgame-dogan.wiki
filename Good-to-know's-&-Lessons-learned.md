@@ -36,7 +36,7 @@ Build and Run the Hello World Program:
 That should be it!  Hopefully this is helpful.  I think this is enough to post under the tutorials; if Laurent would feel so inclined, please feel free to add-to/repost as another installation tutorial.
 
 See [Tutorial Pictures](https://drive.google.com/drive/folders/0B5m8deNWbJhDZ2M0YWVzZW44YVE) for further guidance.
-* Linking order for static linking:
+* Linking order for static linking:  
 sfml-graphics-s-d  
 sfml-window-s-d  
 sfml-main-d  
