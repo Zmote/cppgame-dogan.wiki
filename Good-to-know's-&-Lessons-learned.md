@@ -3,7 +3,8 @@
 * [SFML](#sfml)  
     * [OpenGL Support](#opengl-support)  
     * [Eclipse/Cevelop Setup](#eclipsecevelop-installation)
-* [JavaScript Gamedevelopment](#javascript-game-development)   
+* [JavaScript Gamedevelopment](#javascript-game-development)  
+*** 
 
 #Git
 How to "remove" files defined in gitignore afterwars?  
