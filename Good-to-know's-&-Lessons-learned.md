@@ -54,4 +54,7 @@ freetype
 jpeg  
 
 -s(static), -d(debug), for release, use only -s flagged libs. Notice, audio is not yet included here.  
-Mehr zu Dependencies von SFML beim Static Linking, siehe [SFML:Link](http://www.sfml-dev.org/tutorials/2.4/start-cb.php)
+Mehr zu Dependencies von SFML beim Static Linking, siehe [SFML:Link](http://www.sfml-dev.org/tutorials/2.4/start-cb.php)  
+
+## JavaScript Game Development
+* See [ImpactJS](http://impactjs.com/)
