@@ -1,6 +1,6 @@
-Index
-[Git](#Git)  
-[Git](#SFML)
+# Index  
+* [Git](#git)  
+* [SFML](#sfml)
 
 #Git
 How to "remove" files defined in gitignore afterwars?  
