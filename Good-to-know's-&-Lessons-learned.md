@@ -1,8 +1,8 @@
 # Index  
 * [Git](#git)  
-* [SFML](#sfml)
-** [OpenGL Support](#opengl-support)
-** [Eclipse Setup](#Eclipse/Cevelop Installation)
+* [SFML](#sfml)  
+** [OpenGL Support](#opengl-support)  
+** [Eclipse Setup](#eclipsecevelop-installation)  
 
 #Git
 How to "remove" files defined in gitignore afterwars?  
