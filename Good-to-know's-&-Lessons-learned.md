@@ -1,3 +1,7 @@
+Index
+[Git](#Git)  
+[Git](#SFML)
+
 #Git
 How to "remove" files defined in gitignore afterwars?  
 1. Remove all files from cache/track index: **git rm --cached -r .**  
