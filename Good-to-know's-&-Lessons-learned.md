@@ -68,3 +68,7 @@ Mehr zu Dependencies von SFML beim Static Linking, siehe [SFML:Link](http://www.
 
 ## JavaScript Game Development
 * See [ImpactJS](http://impactjs.com/)
+
+#Win32 Windows Applications (C)
+In Cevelop, you need to include following linker flag in MinGW Settings (MinGW C Linker - > Miscellaneous, in Linker flags input field, type: -mwindows
+This allows to use on system libraries to be linked on compile.
