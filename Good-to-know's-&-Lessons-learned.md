@@ -5,7 +5,8 @@
     * [Eclipse/Cevelop Setup](#eclipsecevelop-installation)
 * [JavaScript Gamedevelopment](#javascript-game-development)  
 * [C Language notes](#c-language-notes)
-    * [Win API notes](#win-api-notes)
+    * [Win API notes](#winapi-notes)
+
 ***
 
 
