@@ -23,7 +23,7 @@ Working with libraries is a little trickier, ie. first off it needs you to build
 7) Example: If I want to use the logging features of Boost, I'll have to link following libraries --> boost_system, boost_log and boost_thread, which on my system look like following: boost_log-mgw61-mt-d-1_63, boost_thread-mgw61-mt-d-1_63, boost_system-mgw61-mt-d-1_63  
 8) I know it's a pain in the ass! But after you've done all of this, a main program could look like this:  
 
-//#include <boost/log/trivial.hpp>  
+//#include //<boost/log/trivial.hpp>  
 
 int main()
 {
