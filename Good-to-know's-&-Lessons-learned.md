@@ -1,4 +1,5 @@
 # Index  
+* [Boost](#boost)
 * [Git](#git)  
 * [SFML](#sfml)  
     * [OpenGL Support](#opengl-support)  
@@ -12,15 +13,15 @@
 Boost has essentially two ways of working, one with header-only and one with built boost binaries, the library files.
 The both aren't mutually exclusive, working with library files can spare you manually linking a lot of headers.
 Working with header-only in boost is pretty straight forward and only requires you to set the right include path(which would be the installation folder of boost, the one-folder above of the directory with the folder "boost" in it).
-Working with libraries is a little trickier, ie. first off it needs you to build the libraries on your system. I'll go over it in a step-by-step fashion:
-1) Enter the directory with your command prompt where the "boost" folder is(that directory also contains the file bootstrap.bat)
-2) execute bootstrap gcc (for MinGW Installations), this will generate the appropriate b2.exe/cmd for your compiler (the one we use for this example is MinGW, which is supported by gcc toolset)
-3) Next, you can install all libraries with b2 --toolset=gcc (with b2 --show-libraries you can get a list of all library names, with another option you can install libraries seperately, like: b2 toolset=gcc regex) --> this will install the libraries into the current folder you're in)
-4) Now, in your current folder, the one where the boost - folder is as well, you should have a new folder named bin.v2. Don't mistake this folder as the one you need to link to as your library path! --> there should be another folder in the same directory called "stage", this is where all the build libraries are put, under stage/lib, that's what will be our library path.
-5) Now, in Cevelop under C++ where you define the Paths and Symbols(where you also define the include paths), navigate to library path and enter <boost_installation_folder>/stage/lib as your library path.
-6) We're almost done. Now we need to link the appropriate libraries for our programm, this might require you to link more than one, for example, for the log library, you'll also need the boost_system library and boost_thread libraries. For the appropriate names, check out the stage/lib folder(they are version and have additional info in their name, like -d for debu version)
-7) Example: If I want to use the logging features of Boost, I'll have to link following libraries --> boost_system, boost_log and boost_thread, which on my system look like following: boost_log-mgw61-mt-d-1_63, boost_thread-mgw61-mt-d-1_63, boost_system-mgw61-mt-d-1_63
-8) I know it's a pain in the ass! But after you've done all of this, a main program could look like this:
+Working with libraries is a little trickier, ie. first off it needs you to build the libraries on your system. I'll go over it in a step-by-step fashion:  
+1) Enter the directory with your command prompt where the "boost" folder is(that directory also contains the file bootstrap.bat)  
+2) execute bootstrap gcc (for MinGW Installations), this will generate the appropriate b2.exe/cmd for your compiler (the one we use for this example is MinGW, which is supported by gcc toolset)  
+3) Next, you can install all libraries with b2 --toolset=gcc (with b2 --show-libraries you can get a list of all library names, with another option you can install libraries seperately, like: b2 toolset=gcc regex) --> this will install the libraries into the current folder you're in)  
+4) Now, in your current folder, the one where the boost - folder is as well, you should have a new folder named bin.v2. Don't mistake this folder as the one you need to link to as your library path! --> there should be another folder in the same directory called "stage", this is where all the build libraries are put, under stage/lib, that's what will be our library path.  
+5) Now, in Cevelop under C++ where you define the Paths and Symbols(where you also define the include paths), navigate to library path and enter <boost_installation_folder>/stage/lib as your library path.  
+6) We're almost done. Now we need to link the appropriate libraries for our programm, this might require you to link more than one, for example, for the log library, you'll also need the boost_system library and boost_thread libraries. For the appropriate names, check out the stage/lib folder(they are version and have additional info in their name, like -d for debu version)  
+7) Example: If I want to use the logging features of Boost, I'll have to link following libraries --> boost_system, boost_log and boost_thread, which on my system look like following: boost_log-mgw61-mt-d-1_63, boost_thread-mgw61-mt-d-1_63, boost_system-mgw61-mt-d-1_63  
+8) I know it's a pain in the ass! But after you've done all of this, a main program could look like this:  
 
 #include <boost/log/trivial.hpp>
 
